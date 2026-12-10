@@ -1,0 +1,15 @@
+dragon-quest
+dragon-quest-windows
+dragon-quest-offline
+dragon-quest-tool
+dragon-quest-monsters-4
+dqm4
+save-editor
+savegame
+dragon-quest-progress-tracker
+dragon-quest-stats-tracker
+dragon-quest-session-log
+dragon-quest-monsters-4-save-editor
+dqm4-save-editor
+dragon-quest-roster-editing
+dragon-quest-stat-skill-points

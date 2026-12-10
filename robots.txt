@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fangwaspvoyage.github.io/dragon-quest-monsters-4-save-editor/sitemap.xml
